@@ -1,5 +1,9 @@
 # Change Log
 
+## Unreleased
+
+- Move udev rules to the [nitrokey-udev-rules](https://github.com/Nitrokey/nitrokey-udev-rules) repository.
+
 ## [v3.2](https://github.com/Nitrokey/libnitrokey/tree/v3.2) (2018-01-16)
 [Full Changelog](https://github.com/Nitrokey/libnitrokey/compare/v3.1...v3.2)
 

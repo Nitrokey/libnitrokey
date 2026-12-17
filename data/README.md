@@ -1,4 +1,11 @@
 
+> [!NOTE]
+> The Nitrokey udev rules are now maintained in the [nitrokey-udev-rules][] repository.
+> The files in this directory will no longer be updated.
+> We recommend to migrate to [nitrokey-udev-rules][].
+
+[nitrokey-udev-rules]: https://github.com/Nitrokey/nitrokey-udev-rules
+
 The specified USB IDs in the Udev rules file are as follows:
 
 | Name                                         |  USB ID   |
